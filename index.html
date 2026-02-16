@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мои закладки</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        background: #053f30;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: stretch;
+        gap: 15px;
+        padding: 20px 8px;
+      }
+      .links a {
+        flex: 0 0 33.333%;
+        font-size: 18px;
+        text-align: center;
+        text-decoration: none;
+        padding: 12px 8px;
+        border-radius: 4px;
+        background: #052d25;
+        color: #dfa74d;
+        box-shadow: -8px 8px 8px 0px rgba(1, 20, 19, 0.2);
+        -webkit-box-shadow: -8px 8px 8px 0px rgba(1, 20, 19, 0.2);
+        -moz-box-shadow: -8px 8px 8px 0px rgba(1, 20, 19, 0.2);
+        transition: all 0.3s;
+      }
+      .links a:hover {
+        scale: 1.02;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="links"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
